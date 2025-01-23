@@ -11,3 +11,5 @@ Champlain # ip addresses: 1
 
 
 ![image](https://github.com/user-attachments/assets/e43072d6-272a-4ec1-a9d2-d4551dfc0c32)
+screenshots
+https://docs.google.com/document/d/1qO_wKf7Ez-8ZmU4-inDtzoudUxWuZ-IebAkY59KJQZo/edit?tab=t.0 
