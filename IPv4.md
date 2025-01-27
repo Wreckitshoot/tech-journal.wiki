@@ -1,0 +1,1 @@
+IPv4, or Internet Protocol version 4, is the technology that allows devices to connect to the internet. It's the most widely used version of the Internet Protocol (IP)
