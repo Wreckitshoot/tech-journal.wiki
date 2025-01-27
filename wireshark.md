@@ -1,0 +1,1 @@
+Wireshark is a free, open-source network analyzer that captures and analyzes network traffic. It's used to troubleshoot network issues, identify security threats, and analyze network protocols. 
