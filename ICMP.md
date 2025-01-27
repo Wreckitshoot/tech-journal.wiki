@@ -1,0 +1,1 @@
+ICMP stands for Internet Control Message Protocol. It's a set of rules that network devices use to communicate errors in data transmission. 
