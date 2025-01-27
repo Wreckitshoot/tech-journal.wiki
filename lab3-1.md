@@ -1,6 +1,7 @@
 * do some communcating using arp
 * "sudo ip -s -s neigh flush all" flush the arp
 * Arp goes around asking other computers which one is the one they are looking for through a broadcast
+* wireshark can detect arp broadcasts
 Deliverable 1
 ![image](https://github.com/user-attachments/assets/f880e7a5-0e97-4008-b8d0-99fe27eb5a20)
 Deliverable 2
