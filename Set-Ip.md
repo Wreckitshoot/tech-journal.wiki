@@ -1,0 +1,1 @@
+To set the IP address and subnet mask on different interfaces of a multilayer switch, you need to access the specific interface configuration mode for each port on the switch, then use the "ip address" command followed by the desired IP address and subnet mask; essentially, you're configuring a logical interface within a VLAN for each physical port you want to assign an IP to. 
