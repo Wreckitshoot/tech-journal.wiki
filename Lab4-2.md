@@ -1,5 +1,6 @@
 * [[Set gateways]] 
 * [[Set Ip]]
+* [[Enter simulation mode]]
 * Q1:
 * ![image](https://github.com/user-attachments/assets/e5e7ba5b-06d2-4414-84ad-ffd2ff6960fd)
 * Q2:
