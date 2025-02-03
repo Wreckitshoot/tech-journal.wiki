@@ -1,1 +1,1 @@
-Button in the bottom left that says simulation
+Button in the bottom right that says simulation
