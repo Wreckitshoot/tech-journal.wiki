@@ -1,0 +1,1 @@
+Show mac-address-table" is a network command that displays the contents of a switch's MAC address table, essentially showing all the devices connected to the switch and their associated MAC addresses, allowing network administrators to see which devices are currently active on the network and on which ports they are connected to. 
