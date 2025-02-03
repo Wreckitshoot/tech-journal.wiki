@@ -1,4 +1,5 @@
-* [[Switch]] 
+* [[Switch]] , if switch> type enable
+* [[show mac-address-table]]
 * PC00 MAC: 0060.5c71.d557
 * PC01 MAC: 0001.4396.8278
 * PC02 MAC: 000D.BDD2.0841
