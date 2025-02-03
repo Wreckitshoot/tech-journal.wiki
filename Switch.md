@@ -1,0 +1,1 @@
+A network switch is a device that connects multiple devices on a local area network (LAN) and forwards data between them. Switches are used to connect devices like computers and servers. 
