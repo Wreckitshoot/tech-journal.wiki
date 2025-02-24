@@ -3,3 +3,6 @@
 * D3: 
 * Subnetting is the use of bits in a network id to properly allocate ip addresses.
 * This lab extends to lab6-2 which was the calculating of the addresses, made easier by the [[lab6-2 video]]
+* Gateways are the networks ip addresses set by the router
+* switch is the conduit between the pcs and the router
+* [[RIP]]
